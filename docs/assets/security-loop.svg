@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">SecureSight security improvement loop</title>
+  <desc id="desc">Scan, detect, explain, fix, and rescan in a continuous security monitoring loop.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#07151d"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="240" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#18303a" stroke-width="1" opacity=".65">
+    <path d="M0 60H1200M0 120H1200M0 180H1200"/>
+    <path d="M120 0V240M360 0V240M600 0V240M840 0V240M1080 0V240"/>
+  </g>
+  <g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+    <g fill="#e2e8f0" font-size="18" font-weight="700">
+      <text x="120" y="132">SCAN</text>
+      <text x="360" y="132">DETECT</text>
+      <text x="600" y="132">EXPLAIN</text>
+      <text x="840" y="132">FIX</text>
+      <text x="1080" y="132">RESCAN</text>
+    </g>
+    <g fill="#94a3b8" font-size="13">
+      <text x="120" y="158">Safe posture checks</text>
+      <text x="360" y="158">Findings + evidence</text>
+      <text x="600" y="158">Plain-language guidance</text>
+      <text x="840" y="158">Actionable remediation</text>
+      <text x="1080" y="158">Verify improvement</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#67e8f9" stroke-width="2" marker-end="url(#arrow)" opacity=".7">
+    <path d="M190 120H290"/>
+    <path d="M430 120H530"/>
+    <path d="M670 120H770"/>
+    <path d="M910 120H1010"/>
+    <path d="M1080 75C900 15 300 15 120 75" stroke-dasharray="8 10"/>
+  </g>
+  <circle r="7" fill="#fff" filter="url(#glow)">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M190 120H290 M430 120H530 M670 120H770 M910 120H1010 M1080 75C900 15 300 15 120 75" />
+  </circle>
+  <g transform="translate(36 30)" fill="none" stroke="url(#accent)" stroke-width="3">
+    <path d="M24 0 48 9v18c0 17-10 29-24 35C10 56 0 44 0 27V9z"/>
+    <path d="m14 28 7 7 14-16"/>
+  </g>
+</svg>
