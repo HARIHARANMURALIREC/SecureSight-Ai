@@ -15,7 +15,7 @@ AI-powered security posture monitoring for small-business websites.
   <a href="#security-model">Security model</a>
 </p>
 
-<img src="docs/assets/security-loop.svg" alt="Animated SecureSight security improvement loop" width="900" />
+<img src="docs/assets/security-loop.png" alt="SecureSight security improvement loop" width="900" />
 
 </div>
 
@@ -91,7 +91,7 @@ The interface is designed for fast decisions: health at a glance, evidence behin
 ## Architecture
 
 <p align="center">
-  <img src="docs/assets/architecture.svg" alt="SecureSight AI architecture diagram" width="900" />
+  <img src="docs/assets/architecture.png" alt="SecureSight AI architecture diagram" width="900" />
 </p>
 
 | Layer | Technology | Responsibility |
