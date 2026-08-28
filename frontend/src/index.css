@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #070a0f;
+  color: #e5e7eb;
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+.grid-bg {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(34, 211, 238, 0.16), transparent),
+    linear-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: auto, 48px 48px, 48px 48px;
+}
+
+.glass {
+  @apply bg-white/[0.04] border border-white/10 backdrop-blur-xl;
+}
+
+.severity-critical {
+  color: #fb7185;
+}
+.severity-high {
+  color: #fb923c;
+}
+.severity-medium {
+  color: #fbbf24;
+}
+.severity-low {
+  color: #38bdf8;
+}
+.severity-informational {
+  color: #94a3b8;
+}

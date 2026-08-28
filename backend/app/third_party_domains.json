@@ -1,0 +1,48 @@
+{
+  "analytics": [
+    "google-analytics.com",
+    "googletagmanager.com",
+    "analytics.google.com",
+    "hotjar.com",
+    "matomo.cloud",
+    "segment.com",
+    "mixpanel.com",
+    "amplitude.com"
+  ],
+  "advertising": [
+    "doubleclick.net",
+    "googleadservices.com",
+    "googlesyndication.com",
+    "facebook.net",
+    "facebook.com",
+    "connect.facebook.net",
+    "ads-twitter.com",
+    "linkedin.com"
+  ],
+  "chat_support": [
+    "intercom.io",
+    "intercom.com",
+    "zendesk.com",
+    "crisp.chat",
+    "drift.com",
+    "tawk.to",
+    "livechatinc.com"
+  ],
+  "cdn_font": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "use.typekit.net",
+    "jsdelivr.net",
+    "cdnjs.cloudflare.com",
+    "cloudflare.com",
+    "unpkg.com",
+    "bootstrapcdn.com"
+  ],
+  "payment": [
+    "stripe.com",
+    "paypal.com",
+    "braintreegateway.com",
+    "squareup.com",
+    "adyen.com"
+  ]
+}
